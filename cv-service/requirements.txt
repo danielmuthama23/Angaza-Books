@@ -1,0 +1,17 @@
+# Core service
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-dotenv==1.0.1
+httpx==0.27.0
+pydantic==2.7.4
+
+# Computer vision
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+
+# Object detection (YOLOv8). This is the one heavy/optional dependency:
+# if it — or a GPU/torch build suited to your machine — isn't installed,
+# yolo_detector.py automatically falls back to a lightweight simulated
+# detector so the rest of the service (streaming, rules, alert dispatch,
+# API) still runs for local development and demos.
+ultralytics==8.2.58
